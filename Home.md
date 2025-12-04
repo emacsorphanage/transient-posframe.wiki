@@ -1,8 +1,6 @@
-*Originally posted at https://github.com/yanghaoxie/transient-posframe/pull/7#issuecomment-2538792470*
+*Originally posted at https://github.com/yanghaoxie/transient-posframe/pull/7#issuecomment-2538792470.*
 
-I've made some changes in Transient to better support displaying the transient menu in a dedicated frame. These will be releases in v0.8.2, very early next year.
-
-I've also updated this pr to take advantage of these improvements. (And sneaked in a some unrelated fixes/changes.)
+I've made some changes in Transient to better support displaying the transient menu in a dedicated frame.
 
 This package now boils down to:
 
